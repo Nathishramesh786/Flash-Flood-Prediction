@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Flash Flood Prediction System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="logo">🌊 FLOOD GUARD</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#monitor">Monitoring</a>
+        <a href="#data">Data Sources</a>
+        <a href="#prediction">Prediction</a>
+        <a href="#alerts">Alerts</a>
+        <a href="#safety">Safety</a>
+    </nav>
+
+    <a href="#prediction" class="login">Dashboard</a>
+
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="tag">SMART DISASTER MANAGEMENT SYSTEM</span>
+
+        <h1>
+            Flash Flood Prediction
+            <span>for Hilly Regions</span>
+        </h1>
+
+        <p>
+            An intelligent early warning system using multi-source
+            data to monitor rainfall, river levels, weather conditions
+            and predict potential flash floods in hilly regions.
+        </p>
+
+
+        <!-- LOCATION DROPDOWN -->
+
+        <form action="#" method="get">
+
+            <div class="search-box">
+
+                <select id="location" name="location" required>
+
+                    <option value="" selected disabled>
+                        -- Select Hilly Region --
+                    </option>
+
+                    <optgroup label="Tamil Nadu">
+                        <option value="Ooty">Ooty</option>
+                        <option value="Kodaikanal">Kodaikanal</option>
+                        <option value="Coonoor">Coonoor</option>
+                        <option value="Valparai">Valparai</option>
+                        <option value="Yercaud">Yercaud</option>
+                        <option value="Kotagiri">Kotagiri</option>
+                        <option value="Yelagiri">Yelagiri</option>
+                    </optgroup>
+
+                    <optgroup label="Kerala">
+                        <option value="Munnar">Munnar</option>
+                        <option value="Wayanad">Wayanad</option>
+                        <option value="Thekkady">Thekkady</option>
+                        <option value="Idukki">Idukki</option>
+                        <option value="Vagamon">Vagamon</option>
+                    </optgroup>
+
+                    <optgroup label="Karnataka">
+                        <option value="Coorg">Coorg</option>
+                        <option value="Chikmagalur">Chikmagalur</option>
+                        <option value="Agumbe">Agumbe</option>
+                        <option value="Madikeri">Madikeri</option>
+                    </optgroup>
+
+                    <optgroup label="Himachal Pradesh">
+                        <option value="Manali">Manali</option>
+                        <option value="Shimla">Shimla</option>
+                        <option value="Dharamshala">Dharamshala</option>
+                        <option value="Kullu">Kullu</option>
+                    </optgroup>
+
+                    <optgroup label="Uttarakhand">
+                        <option value="Mussoorie">Mussoorie</option>
+                        <option value="Nainital">Nainital</option>
+                        <option value="Dehradun">Dehradun</option>
+                        <option value="Rishikesh">Rishikesh</option>
+                    </optgroup>
+
+                    <optgroup label="Other Hilly Regions">
+                        <option value="Darjeeling">Darjeeling</option>
+                        <option value="Gangtok">Gangtok</option>
+                        <option value="Shillong">Shillong</option>
+                        <option value="Cherrapunji">Cherrapunji</option>
+                        <option value="Leh">Leh</option>
+                    </optgroup>
+
+                </select>
+
+                <button type="submit">
+                    Analyze Location
+                </button>
+
+            </div>
+
+        </form>
+
+        <p class="location-note">
+            Select your preferred hilly region to begin monitoring.
+        </p>
+
+    </div>
+
+
+    <div class="hero-image">
+
+        <div class="weather-card">
+
+            <h3>🌧 Weather Status</h3>
+
+            <h2>Heavy Rainfall</h2>
+
+            <p>Sample weather information</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- WEATHER MONITORING -->
+
+<section class="stats" id="monitor">
+
+    <div class="stat-card">
+        <h3>🌧</h3>
+        <p>Rainfall</p>
+        <h2>85 mm</h2>
+        <small>Sample reading</small>
+    </div>
+
+    <div class="stat-card">
+        <h3>🌊</h3>
+        <p>River Water Level</p>
+        <h2>7.5 m</h2>
+        <small>Sample reading</small>
+    </div>
+
+    <div class="stat-card">
+        <h3>💨</h3>
+        <p>Wind Speed</p>
+        <h2>35 km/h</h2>
+        <small>Sample reading</small>
+    </div>
+
+    <div class="stat-card">
+        <h3>🌡</h3>
+        <p>Temperature</p>
+        <h2>22°C</h2>
+        <small>Sample reading</small>
+    </div>
+
+</section>
+
+
+<!-- MULTI SOURCE DATA -->
+
+<section class="data-section" id="data">
+
+    <h2>Multi-Source Data Integration</h2>
+
+    <p class="subtitle">
+        Collecting environmental data from multiple sources
+        for accurate flood prediction.
+    </p>
+
+    <div class="data-grid">
+
+        <div class="data-card">
+            <h3>🌧 Rainfall Data</h3>
+            <p>Rain gauges and weather stations provide rainfall measurements.</p>
+        </div>
+
+        <div class="data-card">
+            <h3>🛰 Satellite Data</h3>
+            <p>Satellite images and cloud analysis monitor weather changes.</p>
+        </div>
+
+        <div class="data-card">
+            <h3>🌊 River Sensors</h3>
+            <p>Water level and flow measurements identify rising river levels.</p>
+        </div>
+
+        <div class="data-card">
+            <h3>⛰ Terrain Data</h3>
+            <p>Elevation, slope and geographical information of hilly regions.</p>
+        </div>
+
+        <div class="data-card">
+            <h3>🌦 Weather Data</h3>
+            <p>Temperature, humidity and wind speed measurements.</p>
+        </div>
+
+        <div class="data-card">
+            <h3>📡 IoT Sensors</h3>
+            <p>Real-time environmental monitoring through connected sensors.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FLOOD PREDICTION -->
+
+<section class="prediction" id="prediction">
+
+    <h2>Flash Flood Risk Prediction</h2>
+
+    <p class="subtitle">
+        Sample flood risk dashboard.
+    </p>
+
+    <div class="prediction-box">
+
+        <div>
+            <h3>Current Flood Risk Level</h3>
+            <h1 class="high">HIGH RISK</h1>
+            <p>Illustrative demonstration value</p>
+        </div>
+
+        <div class="risk-meter">
+
+            <div class="circle">
+                <span>78%</span>
+            </div>
+
+            <p>Sample Risk Score</p>
+
+        </div>
+
+    </div>
+
+    <div class="recommendation">
+        ⚠ Heavy rainfall and increasing river levels may increase
+        the possibility of flash floods. Follow official weather
+        and disaster management alerts.
+    </div>
+
+</section>
+
+
+<!-- EMERGENCY ALERTS -->
+
+<section class="alerts" id="alerts">
+
+    <h2>Emergency Alerts</h2>
+
+    <div class="alert-card">
+        <span>⚠</span>
+        <div>
+            <h3>Heavy Rainfall Alert</h3>
+            <p>Sample notification for continuous rainfall.</p>
+        </div>
+    </div>
+
+    <div class="alert-card">
+        <span>🌊</span>
+        <div>
+            <h3>River Level Warning</h3>
+            <p>Sample notification for increasing river levels.</p>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- SAFETY RECOMMENDATIONS -->
+
+<section class="safety" id="safety">
+
+    <h2>Safety Recommendations</h2>
+
+    <div class="safety-grid">
+
+        <div>🚨 Follow official emergency alerts</div>
+
+        <div>🏠 Move to safer elevated locations when instructed</div>
+
+        <div>🚫 Avoid crossing flooded roads and streams</div>
+
+        <div>📱 Keep emergency contacts accessible</div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3>🌊 FLOOD GUARD</h3>
+
+    <p>Smart Flash Flood Prediction System</p>
+
+    <p>Multi-Source Data | AI Prediction | Early Warning</p>
+
+    <small>© 2026 Flood Guard Project</small>
+
+</footer>
+
+</body>
+</html>
+
+
+
